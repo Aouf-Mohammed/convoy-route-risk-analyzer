@@ -6,8 +6,10 @@ class PlaceSearchService {
   final String _backendUrl;
   Timer? _debounceTimer;
 
-  PlaceSearchService({String backendUrl = 'http://localhost:8000'})
-      : _backendUrl = backendUrl;
+  PlaceSearchService({
+    String backendUrl =
+        'https://convoy-route-risk-analyzer-nr0xfmztj.vercel.app',
+  }) : _backendUrl = backendUrl;
 
   /// Search for places via backend geocoding proxy
   Future<List<PlaceResult>> searchPlaces(String query) async {
